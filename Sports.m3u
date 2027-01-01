@@ -376,20 +376,13 @@ https://tglmp02.akamaized.net/out/v1/1063ebb215c14312ba9d4e415ac706d2/manifest.m
 #KODIPROP:inputstream.adaptive.license_key=e9c4f7312a854d69b0137f6e8c2a5490:1105fa92173b06885be336b887bc4d26
 https://ucdn.mediaquest.com.ph/bpk-tv/cg_onesportsplus_hd1/default/index.mpd
 
-#EXTINF:-1 tvg-id="0" group-title="|AU| AUSTRALIA" tvg-logo="http://103.176.90.118/picons-dino/logos/FOX-SPORTS.png",AU - FOX SPORTS 502
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=259843
+#EXTINF:-1 tvg-id="0" group-title="Fox Sports" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mMJL3P-vcTLif2h4V_S17ksNozzOICQKXMMmfdowlx9Q=s900-c-k-c0x00ffffff-no-rj",Fox Sports 501 Hd
+https://sxcce.dpdns.org/live/89860.m3u8
 
-#EXTINF:-1 tvg-id="0" group-title="|AU| AUSTRALIA" tvg-logo="http://103.176.90.118/picons-dino/logos/FOX-SPORTS-503.png",AU - FOX SPORTS 503
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=259844
+#EXTINF:-1 tvg-id="0" group-title="Fox Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu8AwizOuPYHimkGEtDhawDdxraCYsvjx7VFYS-mWl7Q&s=10",Fox Sports 503 Hd
+https://sxcce.dpdns.org/live/1470707.m3u8
 
-#EXTINF:-1 tvg-id="0" group-title="|AU| AUSTRALIA" tvg-logo="http://103.176.90.118/picons-dino/logos/FOX-SPORTS.png",AU - FOX SPORTS 504
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=259845
+#EXTINF:-1 tvg-id="0" group-title="Fox Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzRAK1XVAyUV5ucuurtN1bMWewfTHanthY1ieCBPvDZw&s",Fox Sports 505 Hd
+https://sxcce.dpdns.org/live/193905.m3u8
 
-#EXTINF:-1 tvg-id="0" group-title="|AU| AUSTRALIA" tvg-logo="http://103.176.90.118/picons-dino/logos/FOX-SPORTS-507.png",AU - FOX SPORTS 505
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=617191
 
-#EXTINF:-1 tvg-id="0" group-title="|AU| AUSTRALIA" tvg-logo="http://103.176.90.118/picons-dino/logos/FOX-SPORTS-507.png",AU - FOX SPORTS 506
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=617192
-
-#EXTINF:-1 tvg-id="0" group-title="|AU| AUSTRALIA" tvg-logo="http://103.176.90.118/picons-dino/logos/FOX-SPORTS-507.png",AU - FOX SPORTS 507
-https://bdix.spidy.online/MAC/SBHGOLD/play.php?id=259846
